@@ -1,0 +1,15 @@
+SecureApp/
+├── app/
+│   ├── __init__.py               # Initializes the Flask app
+│   ├── routes.py                 # Contains route definitions (e.g., /register, /login)
+│   ├── crypto_utils.py           # AES encryption and decryption utilities
+│   ├── DatabaseHandler.py        # SQLite DB setup and queries
+│   └── templates/
+│       ├── index.html            # Homepage
+│       ├── login.html            # Login form
+│       └── register.html         # Registration form
+├── .env                          # Contains ENCRYPTION_KEY and other secrets
+├── main.py                       # Entry point; runs the Flask app
+├── requirements.txt              # List of Python dependencies
+├── README.md                     # Project overview, setup instructions
+└── users.db                      # SQLite database (generated at runtime)
